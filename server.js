@@ -204,7 +204,7 @@ async function sendMetaJoinEvent(request, channelId, userId, attribution = {}) {
   const payload = {
     data: [
       {
-        event_name: "Join",
+        event_name: "Subscribe",
         event_time: Math.floor(Number(request.date)),
         event_id: eventId,
         action_source: "website",
